@@ -1,0 +1,21 @@
+.header {
+  font-size: 2rem; /* Medium size */
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color:#2c2c2c;  /* Darker gray */
+;  
+  background: linear-gradient(270deg, #ff7e5f, #feb47b, #ff9966, #ff7e5f);
+  background-size: 500% 500%;  /* Makes gradient wide for animation */
+  padding: 10px 0;
+  margin: 0;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  animation: gradientShift 8s ease infinite; /* Animate gradient */
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

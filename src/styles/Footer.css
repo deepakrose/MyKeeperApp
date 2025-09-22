@@ -1,0 +1,14 @@
+.footer {
+  background: linear-gradient(90deg, #ff7e5f, #feb47b); /* Orange gradient */
+  color: #2c2c2c;             
+  text-align: center;       
+  padding: 15px 0;          
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  
+  position: fixed;   /* Stays in place */
+  bottom: 0;         
+  left: 0;
+  width: 100%;       
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.15); /* Soft shadow on top */
+}
